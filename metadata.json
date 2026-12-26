@@ -1,0 +1,6 @@
+{
+  "name": "VocaDub Studio",
+  "description": "Production AI video and audio translation, speech recognition, dubbing, multi-track timeline editor, and media export platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
